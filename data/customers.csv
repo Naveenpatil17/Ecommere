@@ -1,0 +1,101 @@
+customer_id,customer_name,email,phone,address,city,country,created_at
+1,Allison Hill,donaldgarcia@example.net,+1-219-560-0133,79402 Peterson Drives Apt. 511,Davisstad,Netherlands,2024-06-07T02:15:45
+2,Monica Herrera,smiller@example.net,+1-659-931-0341x316,55341 Amanda Gardens Apt. 764,Lake Mark,Seychelles,2025-07-09T08:55:23
+3,Rodney Trujillo,nadams@example.net,001-653-876-7242x388,3287 Katelyn Wall Apt. 226,South Patrickmouth,Marshall Islands,2024-05-27T21:56:06
+4,Shannon Smith,maldonadoamanda@example.com,001-551-446-2704x82814,88095 Smith Lake Suite 303,North Jessicaland,Senegal,2025-01-01T09:35:56
+5,Betty Alvarez,josephbrennan@example.com,383.546.5787,50983 Adrian Station,East Carloston,Tokelau,2024-07-28T06:52:11
+6,David Caldwell,ambercummings@example.net,001-773-876-3116,0106 Mcbride Coves Apt. 338,Taylorburgh,Fiji,2024-11-07T23:14:55
+7,Thomas Ramos,williamsyvette@example.org,432-867-7360,4746 Moore Hill,North Beth,Mauritius,2023-12-31T23:34:04
+8,Amy Silva,brianromero@example.org,291-336-1939,998 Donovan Ford Suite 346,Lake Debbie,Kuwait,2024-07-17T05:12:23
+9,Taylor Smith,jonesjason@example.com,(651)235-4278,124 Pamela Summit Apt. 449,Lake Matthew,Poland,2025-03-21T06:17:19
+10,Kathy King,davisrodney@example.com,2053242786,280 Aguilar Drive,Andersonport,Haiti,2025-10-12T21:27:57
+11,Valerie Williams,jason31@example.com,001-686-492-3226x02563,0733 Bailey View,East Andrew,Congo,2024-09-19T03:10:50
+12,Sean Rasmussen,michael86@example.net,+1-350-814-2940,569 Paul Ports Apt. 406,New Saraside,Poland,2025-05-26T10:23:00
+13,Nancy Gonzalez,qjones@example.com,+1-551-848-4656x482,299 Sullivan Village Apt. 443,Floydmouth,Lao People's Democratic Republic,2024-10-22T18:43:28
+14,Daniel Kennedy,donnacampbell@example.net,+1-395-913-4332x0037,936 Ross Drive Apt. 163,Port Susan,Maldives,2024-11-09T11:04:26
+15,David Charles,danderson@example.net,589.657.9868x72774,347 Jennifer Freeway Suite 558,East Edwardfurt,Puerto Rico,2024-03-12T07:43:58
+16,Amy Russell,nperry@example.com,(590)996-7054x6688,6706 Caldwell Union,Ramseymouth,Uruguay,2024-02-21T18:23:27
+17,Ms. Susan Vargas,millerroy@example.com,(804)665-3755,1708 Zoe Keys Apt. 100,East Mary,Nigeria,2024-03-11T23:50:57
+18,John Wilson,stevenscott@example.com,(699)812-4190,319 Curtis Trail Suite 919,West Amandastad,Bangladesh,2024-12-11T15:01:44
+19,Alexandria Fisher,xgarcia@example.net,626.728.4987x769,47379 Rogers Park,Hunterborough,Guinea,2025-07-26T07:54:34
+20,Douglas Carlson,angela83@example.org,367.683.7770,3495 Tran Key,Barajasside,Greenland,2024-08-13T21:27:35
+21,Denise King,griffithleslie@example.net,+1-623-337-4989,3524 Jean Crossroad,Brandonton,Micronesia,2024-06-28T13:03:29
+22,Beth Oneill,agarcia@example.net,377-275-2047x1167,94131 Obrien Turnpike,Port Alexandra,Korea,2025-10-20T06:59:07
+23,Scott Branch,ashley09@example.net,333-441-2328,7974 Jesse Squares,Jacquelinemouth,Barbados,2025-05-01T13:01:12
+24,Dennis Moody,ronaldstephens@example.net,(642)910-2499,4648 Kim Rapid,South Jessicaview,Anguilla,2024-01-24T13:41:34
+25,Michael Valencia,keyemily@example.com,001-802-978-7429,5655 Mia Isle,Steeleport,Panama,2024-09-20T16:12:26
+26,Krista Gibson,johnny16@example.net,9879603859,48247 Martinez Roads,Lake Eric,Micronesia,2023-11-25T06:08:48
+27,Anna Gay,murraydavid@example.org,448.346.7737x8263,5840 Barber Villages Suite 278,Reedside,Serbia,2025-01-09T17:30:25
+28,Timothy Kane,ashleyhall@example.com,7573662702,87026 Charles Tunnel Suite 596,Port Markside,Hong Kong,2024-07-17T14:13:41
+29,Stacy Freeman,williamsonjimmy@example.net,631-761-1724x0050,2386 George Common Suite 937,East Steven,Equatorial Guinea,2024-11-05T14:15:05
+30,Adam Ballard,erica21@example.com,(894)764-7436x713,406 Smith Way Apt. 974,New Laurie,Cyprus,2025-03-23T02:39:13
+31,David Campos,courtneyberger@example.net,7478095214,28588 Rivas Glens,Coffeyport,San Marino,2025-09-20T16:36:42
+32,Brian Mccarty,karenperez@example.net,001-868-751-6048x1754,370 Herman Forges,Lake Madisonport,Pakistan,2024-09-26T18:25:22
+33,Andrew Johnson,pwilson@example.net,(367)958-6926,0537 Sampson Walk Suite 158,Bruceview,Comoros,2024-02-17T12:27:30
+34,Samantha Davis,darleneharper@example.org,5535293183,90422 Lindsey Creek Apt. 205,New Mario,China,2024-06-07T18:02:43
+35,Patrick Fox,alvarezkimberly@example.net,001-917-283-9084,6617 Jones Common,Charleneland,Brunei Darussalam,2024-06-15T05:54:22
+36,Lauren Joseph,hvang@example.com,789.961.1836x736,1565 Brooks Drives Suite 111,South Colinstad,Sudan,2024-02-23T16:45:51
+37,Laurie Hoffman,elizabeth65@example.net,001-360-749-4519x83273,49368 Chelsea Shoals Suite 024,Sandrastad,Albania,2024-04-03T12:52:51
+38,Kylie Morales,joycebonilla@example.org,001-383-266-7525x4599,90147 Tucker Mills,Nelsonhaven,Brazil,2024-08-08T17:43:29
+39,Douglas Gregory,trose@example.org,669.600.3432,07622 Patel Forks Suite 160,Smithland,Tokelau,2024-07-14T19:06:34
+40,Laura Mckinney,zroberts@example.org,829-675-1613x69681,52181 Rebecca Keys Suite 231,West James,Netherlands,2024-03-12T08:56:08
+41,Mary Thompson,kmarshall@example.net,299.755.2717x744,7700 Decker Club,New Brookefurt,Kyrgyz Republic,2025-02-07T09:21:38
+42,Rebecca Huang,kstout@example.net,759.378.2071,37788 Michael Haven,Ortizmouth,Philippines,2025-02-21T00:38:12
+43,Mark Cook,cody64@example.com,001-692-851-9254x6291,81685 Michael Falls Apt. 573,East Eric,French Polynesia,2025-08-31T12:31:20
+44,Katie Fernandez,stanleynancy@example.net,(296)822-2927,379 Goodwin Tunnel Suite 383,Tammyfort,United Kingdom,2025-08-24T06:52:42
+45,Michael Hudson,smurray@example.com,386.623.9240x75818,47826 Stacey Forges,Wilkersontown,Israel,2023-12-26T00:01:00
+46,James Hughes,brooksanthony@example.org,001-352-220-4727x790,28986 Kimberly Freeway Suite 103,Fowlermouth,Bahrain,2024-02-08T17:46:38
+47,Kathryn Herrera,jennifercarter@example.org,+1-253-896-2185x188,65405 Michael Street Apt. 952,West Amyburgh,Switzerland,2025-07-11T19:30:25
+48,Veronica Mendoza,lisabrown@example.com,8439030548,34505 Martinez Land Suite 676,Terrifort,Puerto Rico,2024-12-05T01:44:40
+49,Robert Adams,acostachristian@example.net,(984)851-1544,757 Jessica Knoll,Hillton,Belarus,2025-04-18T23:00:39
+50,Heidi Owen,stephaniethomas@example.net,+1-770-721-3556x90927,92856 Banks Gateway Apt. 027,Mcintyreville,Estonia,2025-07-08T13:37:17
+51,Jeremy Davies,heather73@example.org,(617)627-1551,258 David Flats,East Kristy,Anguilla,2024-08-20T22:50:06
+52,Jackie Lara,cherylmiller@example.com,(778)466-9125x1778,68018 Kevin Estates,Sarahbury,Guatemala,2024-12-21T16:11:32
+53,Sarah King,david49@example.net,782-299-2299,09439 Montgomery Burgs,Smallside,French Guiana,2025-03-27T05:15:19
+54,Karen Ballard,eevans@example.net,4277677359,562 Robertson Coves Suite 371,Shannonberg,Bhutan,2023-12-23T22:35:14
+55,James Gilbert,sydneybarrera@example.com,001-953-227-8774,8733 Williams Haven,Harperfort,France,2025-01-04T11:52:37
+56,Brian Anderson,jessica65@example.org,(609)383-5841x6878,65585 James Pass,Porterton,Argentina,2024-02-29T01:46:46
+57,Regina Stone,catherinerobertson@example.com,+1-652-969-4958x887,5169 Robles Stream,New Thomasshire,Morocco,2024-05-09T08:56:58
+58,Lauren Jackson,rhernandez@example.org,8915307562,970 April Points Suite 786,Suemouth,United States Minor Outlying Islands,2025-01-01T17:26:42
+59,Hector Ingram,chelsea33@example.com,+1-743-644-3757,98665 Kelly Heights Apt. 574,Lewisside,Faroe Islands,2025-11-08T08:03:47
+60,Denise Rodriguez,johnsantiago@example.net,230.416.5712,773 Morris Rue Apt. 193,East Robertburgh,Vietnam,2025-10-28T22:28:18
+61,Russell French,sharonhayden@example.com,9044991547,3152 Wong Stravenue Apt. 054,East Cheryl,Northern Mariana Islands,2025-10-11T09:19:31
+62,Jeffrey Murphy,lcaldwell@example.org,253.604.6374x5499,301 Parker Lodge Suite 145,East Susan,Lesotho,2024-03-12T14:49:20
+63,William Brooks,ztodd@example.net,339.218.7851,822 Bond Mills,Lake Jamieshire,Liechtenstein,2024-01-24T06:30:41
+64,Jill Brown,williambryant@example.org,+1-374-206-4039,1801 Johnson Lodge Apt. 265,Westfurt,Honduras,2024-01-15T23:12:16
+65,Mary Ryan,david86@example.net,(830)504-7868,5243 Antonio Shore,Mendeztown,Dominican Republic,2024-04-22T16:52:34
+66,Kirk Griffin,sanchezbradley@example.com,783.702.8439,2836 Hill Point,Lake Erika,Moldova,2024-12-03T14:16:39
+67,Gregory Schneider,ufloyd@example.net,(862)846-2873x34270,3435 Sandra Vista,Christopherborough,Austria,2024-06-10T03:43:23
+68,Larry Williams,lopezkathleen@example.net,+1-583-873-5403x31739,546 Ferguson Knolls,Josehaven,Turkmenistan,2024-12-04T21:09:25
+69,Robert Bowen,robin55@example.com,8936204899,53693 Pierce Spur,Jonathanfort,Saint Kitts and Nevis,2025-03-27T01:17:16
+70,Julia Oconnor,gary87@example.org,+1-508-301-0062,38750 Hopkins Brook,New Andreatown,Andorra,2024-12-29T20:17:47
+71,Kimberly Mitchell,ldrake@example.org,682-833-9845,6793 Kevin Views,Lake Victoriaton,Bermuda,2024-09-24T10:10:17
+72,Juan Brown,warnerchristopher@example.com,+1-659-218-0339x7401,0392 Hickman Hills,New John,Syrian Arab Republic,2025-09-04T09:59:27
+73,Steven Rivera,krystalnorris@example.org,650.916.3159x99650,58662 Miller River Suite 311,Ericberg,Saint Vincent and the Grenadines,2024-09-12T06:18:59
+74,Brian Smith,sean41@example.org,226-378-8861,199 Shields Bridge Suite 661,New Adriana,Poland,2024-09-05T08:35:44
+75,Derrick Adams,bryanhamilton@example.com,671-254-3799x3712,9657 Jordan View Apt. 459,South Leon,Indonesia,2024-07-19T12:23:37
+76,Michael Henry,markramirez@example.com,(619)339-8280x737,724 Johnny Drives Suite 617,Aguilarside,Madagascar,2025-10-31T22:26:41
+77,Melissa Stephens,jacqueline89@example.net,713-852-9096,14388 Sean Lock,Bartonshire,Portugal,2024-12-07T08:35:41
+78,Zachary Webb,robert11@example.net,(954)357-3875,751 Williams Station Apt. 051,Lake John,China,2025-01-16T07:35:23
+79,Justin Mullen,laurensoto@example.org,+1-666-309-3796x6033,255 Stephen Greens,Rosemouth,Nepal,2024-09-11T11:59:50
+80,Laurie Bailey,rwilliamson@example.net,899-812-5134x1252,662 Reid Square,New Garrett,France,2024-03-02T14:33:12
+81,Ryan Harvey,stephanie72@example.org,(588)676-7677x2190,3842 Cunningham Trail,Dunnville,Montserrat,2024-02-11T08:12:09
+82,Joshua Ritter,wolfscott@example.org,(713)840-7451x71339,233 Ashley Place,Candiceburgh,Gibraltar,2025-05-14T11:44:59
+83,Kenneth Farley,taylorkaren@example.com,9424232536,667 Cynthia Trafficway Apt. 684,Shawnfort,Greece,2025-02-08T15:40:26
+84,Raymond Oconnor,sreid@example.com,686-736-3745,750 Cory Tunnel,Smithburgh,Kazakhstan,2024-11-03T05:21:04
+85,Tyler Harris,nicoleturner@example.com,554-815-2064,103 Miller Ramp,New Erin,Algeria,2023-11-20T21:32:00
+86,Ruth Mcneil,ebenson@example.org,861.411.5542,89092 Bell Forest,South Christina,Kenya,2025-09-12T14:05:59
+87,Steven Taylor,lawrencepatrick@example.com,523-841-3899x94043,037 Rodriguez Parks Apt. 805,Davidshire,Italy,2024-08-24T11:01:06
+88,Carrie Ruiz,smithcarlos@example.com,800.368.4866,1418 Terri Drives,Peterland,Georgia,2025-05-10T07:29:55
+89,Troy Allen,christopherhamilton@example.com,+1-690-442-1020x275,41056 Warren Greens Apt. 778,Brianshire,Chad,2024-08-26T05:26:00
+90,Raymond Shannon,perezwilliam@example.org,8305756220,65419 Wilson Spring Apt. 238,South Caseymouth,Tonga,2024-06-20T21:49:04
+91,Emily Miller,msmith@example.com,001-549-437-5973,0385 Stephanie Alley,Sweeneyport,Bosnia and Herzegovina,2024-04-22T00:20:12
+92,Cynthia Vasquez,kaufmandouglas@example.com,303-486-5719,99062 Kelly Vista Suite 655,Nelsonland,Western Sahara,2024-04-20T02:04:25
+93,Randy Rodriguez,martinsteven@example.com,385-437-4741,903 Hernandez Station Apt. 568,Lake Kentburgh,Antarctica (the territory South of 60 deg S),2024-09-23T17:39:13
+94,Kristi Pierce,murraylinda@example.org,600-332-3651,37215 Brad Mountain,East Sandrachester,Swaziland,2025-05-30T07:36:22
+95,Allen Vega,michaelodonnell@example.com,972-209-9934x768,6263 Crystal Unions,South Kimberlystad,Lesotho,2025-01-10T13:47:02
+96,Hailey Cunningham,paul20@example.com,+1-530-540-7859x321,039 Kelly Villages Apt. 239,Lindastad,United States Minor Outlying Islands,2025-02-16T02:45:38
+97,Michael Meza,annalopez@example.com,+1-542-270-1039,59325 Samantha Vista Suite 002,Port Daniel,Malta,2025-09-13T03:16:41
+98,Benjamin Bush,vwillis@example.com,622-667-5289x53926,09690 Carrie Valleys,Lake Ariana,Vietnam,2024-12-04T00:47:46
+99,Patrick Young,gary15@example.com,2438315410,626 Macias Keys Suite 179,East Shannon,South Georgia and the South Sandwich Islands,2025-09-01T13:23:30
+100,Alejandro Green,jonesgeorge@example.com,(818)415-9970,01533 Terry Stravenue Suite 443,North Philipside,Tajikistan,2024-11-29T23:10:32
